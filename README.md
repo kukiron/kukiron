@@ -21,7 +21,7 @@ engineering projects through public case studies.
   A production Next.js redesign covering frontend maintainability, image
   handling, styling conventions, and release engineering.
 
-[View all engineering case studies][case-studies]
+<!-- [View all engineering case studies][case-studies] -->
 
 ### B2B Product Prototypes
 
